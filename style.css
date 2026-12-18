@@ -1,0 +1,33 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+.registration-card {
+    max-width: 550px;
+    margin: 60px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.result {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #e8f5e9;
+    border-radius: 10px;
+}
